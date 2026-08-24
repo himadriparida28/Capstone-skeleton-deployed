@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  /* Aavedan Setu design tokens */
+  --color-ink: #16233a;       /* deep indigo — authority, headings, nav */
+  --color-ink-soft: #3a4a63;  /* secondary text on light */
+  --color-paper: #f3eee0;     /* warm parchment — page background */
+  --color-paper-raised: #fbf8f0; /* card surface, lighter than page */
+  --color-brass: #b5811f;     /* turmeric-brass — primary accent, CTAs */
+  --color-brass-soft: #e4d2a4;/* brass tint for subtle fills/borders */
+  --color-bridge: #1f6f5c;    /* bridge-teal — secondary accent, success/links */
+  --color-bridge-soft: #cfe3dc;
+  --color-signal: #a9432f;    /* muted brick red — alerts, rejected/overdue */
+  --color-signal-soft: #ecd6cf;
+  --color-line: #d8cfb8;      /* hairline borders on paper */
+
+  --font-display: "Fraunces Variable", ui-serif, Georgia, serif;
+  --font-body: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+}
+
+@theme inline {
+  --color-ink: var(--color-ink);
+  --color-ink-soft: var(--color-ink-soft);
+  --color-paper: var(--color-paper);
+  --color-paper-raised: var(--color-paper-raised);
+  --color-brass: var(--color-brass);
+  --color-brass-soft: var(--color-brass-soft);
+  --color-bridge: var(--color-bridge);
+  --color-bridge-soft: var(--color-bridge-soft);
+  --color-signal: var(--color-signal);
+  --color-signal-soft: var(--color-signal-soft);
+  --color-line: var(--color-line);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-data: var(--font-data);
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+::selection {
+  background: var(--color-brass-soft);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brass);
+  outline-offset: 2px;
+}
